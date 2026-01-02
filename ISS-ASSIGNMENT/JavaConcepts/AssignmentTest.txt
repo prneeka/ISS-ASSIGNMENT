@@ -1,0 +1,2 @@
+This is data stored for Task 12.
+Java File I/O is successful!
